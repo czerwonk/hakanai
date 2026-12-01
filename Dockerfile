@@ -8,7 +8,7 @@ COPY . .
 ENV SKIP_ASSET_BUILD=1
 RUN cargo build --release --package hakanai-server
 
-FROM gcr.io/distroless/cc-debian13@sha256:dac90a25ffe03ebaace90cda886b081e61ab6cd77ac47eda51f7bcc15c320765
+FROM gcr.io/distroless/cc-debian13@sha256:e8343d4a7da8bb210df0c3ea29de38bbadbba6c773bed0cd8bde506fca3a5c44
 COPY --from=builder /src/target/release/hakanai-server /app/hakanai-server
 ADD ./server/custom /custom
 ENV HAKANAI_CUSTOM_ASSETS_DIR=/custom
