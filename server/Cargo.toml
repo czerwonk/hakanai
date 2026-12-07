@@ -2,7 +2,7 @@
 
 [package]
 name = "hakanai-server"
-version = "3.1.2"
+version = "3.1.3"
 edition = "2024"
 license = "Apache-2.0"
 description = "Server for Hakanai, a secure secret sharing service."
@@ -13,7 +13,7 @@ categories = ["cryptography", "security"]
 
 [dependencies]
 actix-cors = "0.7.2"
-actix-web = "4.20.0"
+actix-web = "4.21.0"
 anyhow = "1.0.105"
 async-trait = "0.1.92"
 base64 = "0.23.1"
@@ -21,7 +21,7 @@ clap = { version = "4.6.10", features = ["derive", "env"] }
 futures-util = "0.3"
 hakanai-lib = { workspace = true, features = ["minimal"] }
 humantime = "2.4.0"
-ipnet = "2.12.2"
+ipnet = "2.12.3"
 opentelemetry = "0.33.1"
 opentelemetry-appender-tracing = "0.33.1"
 opentelemetry-instrumentation-actix-web = { version = "0.25.0", features = [
@@ -35,11 +35,11 @@ opentelemetry-otlp = { version = "0.33.1", features = [
 ] }
 opentelemetry_sdk = { version = "0.33.1", features = ["rt-tokio"] }
 rand = "0.10.4"
-redis = { version = "1.8.3", features = ["tokio-comp", "connection-manager"] }
+redis = { version = "1.8.4", features = ["tokio-comp", "connection-manager"] }
 reqwest = { version = "0.13.5", features = ["json"] }
 serde = { version = "1.0.229", features = ["derive"] }
-serde_json = "1.0.154"
-sha2 = "0.11.2"
+serde_json = "1.0.157"
+sha2 = "0.11.3"
 thiserror = "2.0.21"
 tokio = { version = "1.54.1", features = ["full"] }
 tracing = "0.1.44"
@@ -50,8 +50,8 @@ ulid = { version = "3.0.0", features = ["serde"] }
 [build-dependencies]
 anyhow = "1.0.105"
 handlebars = "6.4.4"
-serde_json = "1.0.154"
+serde_json = "1.0.157"
 
 [dev-dependencies]
-serde_json = "1.0.154"
+serde_json = "1.0.157"
 tempfile = "3.27.0"
