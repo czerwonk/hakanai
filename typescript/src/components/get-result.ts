@@ -94,7 +94,6 @@ function createSecretTextarea(elementId: string, decodedBytes: ArrayBuffer): HTM
   const decoder = new TextDecoder();
   textarea.value = decoder.decode(decodedBytes);
 
-  textarea.addEventListener("click", () => textarea.select());
   return textarea;
 }
 
