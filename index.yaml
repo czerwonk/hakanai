@@ -5,8 +5,38 @@ entries:
       category: Security
       licenses: MIT
     apiVersion: v2
+    appVersion: v3.1.4
+    created: "2026-12-22T10:38:49.013828414Z"
+    dependencies:
+    - condition: redis.enabled
+      name: redis
+      repository: oci://registry-1.docker.io/bitnamicharts
+      version: ~20.5.0
+    description: A minimalist one-time secret sharing service implementing zero-knowledge
+      principles
+    digest: a22f63d4b3fcb6ae25d899714e08fd992559dcdea5daab4b76b51ba04ae435ae
+    home: https://github.com/czerwonk/hakanai
+    keywords:
+    - secret-sharing
+    - zero-knowledge
+    - security
+    - encryption
+    maintainers:
+    - email: daniel@routing.rocks
+      name: Daniel Brendgen-Czerwonk
+    name: hakanai
+    sources:
+    - https://github.com/czerwonk/hakanai
+    type: application
+    urls:
+    - https://czerwonk.github.io/hakanai/hakanai-0.15.18.tgz
+    version: 0.15.18
+  - annotations:
+      category: Security
+      licenses: MIT
+    apiVersion: v2
     appVersion: v3.1.3
-    created: "2026-12-07T14:20:39.155305007Z"
+    created: "2026-12-22T10:38:49.006535709Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -36,7 +66,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v3.1.2
-    created: "2026-12-07T14:20:39.149747435Z"
+    created: "2026-12-22T10:38:48.99908097Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -66,7 +96,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v3.1.1
-    created: "2026-12-07T14:20:39.143785292Z"
+    created: "2026-12-22T10:38:48.991164605Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -96,7 +126,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v3.1.0
-    created: "2026-12-07T14:20:39.138860233Z"
+    created: "2026-12-22T10:38:48.983813548Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -126,7 +156,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v3.0.13
-    created: "2026-12-07T14:20:39.133073435Z"
+    created: "2026-12-22T10:38:48.976261563Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -156,7 +186,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v3.0.12
-    created: "2026-12-07T14:20:39.127187202Z"
+    created: "2026-12-22T10:38:48.968368974Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -186,7 +216,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v3.0.11
-    created: "2026-12-07T14:20:39.12118201Z"
+    created: "2026-12-22T10:38:48.960924488Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -216,7 +246,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v3.0.10
-    created: "2026-12-07T14:20:39.11540008Z"
+    created: "2026-12-22T10:38:48.953635915Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -246,7 +276,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v3.0.9
-    created: "2026-12-07T14:20:39.199444428Z"
+    created: "2026-12-22T10:38:49.07027503Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -276,7 +306,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v3.0.8
-    created: "2026-12-07T14:20:39.194627252Z"
+    created: "2026-12-22T10:38:49.063064529Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -306,7 +336,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v3.0.7
-    created: "2026-12-07T14:20:39.188121641Z"
+    created: "2026-12-22T10:38:49.056916796Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -336,7 +366,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v3.0.6
-    created: "2026-12-07T14:20:39.182656211Z"
+    created: "2026-12-22T10:38:49.049602726Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -366,7 +396,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v3.0.5
-    created: "2026-12-07T14:20:39.177063695Z"
+    created: "2026-12-22T10:38:49.042125368Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -396,7 +426,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v3.0.4
-    created: "2026-12-07T14:20:39.171569963Z"
+    created: "2026-12-22T10:38:49.03474295Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -426,7 +456,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v3.0.3
-    created: "2026-12-07T14:20:39.166252373Z"
+    created: "2026-12-22T10:38:49.02750464Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -456,7 +486,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v3.0.2
-    created: "2026-12-07T14:20:39.160841953Z"
+    created: "2026-12-22T10:38:49.020239934Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -486,7 +516,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v3.0.1
-    created: "2026-12-07T14:20:39.109735301Z"
+    created: "2026-12-22T10:38:48.94650293Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -516,7 +546,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v3.0.0
-    created: "2026-12-07T14:20:39.10416005Z"
+    created: "2026-12-22T10:38:48.940331814Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -546,7 +576,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.20.4
-    created: "2026-12-07T14:20:39.098502997Z"
+    created: "2026-12-22T10:38:48.932732043Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -576,7 +606,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.20.3
-    created: "2026-12-07T14:20:39.092747921Z"
+    created: "2026-12-22T10:38:48.925187982Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -606,7 +636,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.20.2
-    created: "2026-12-07T14:20:39.08673565Z"
+    created: "2026-12-22T10:38:48.917245308Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -636,7 +666,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.20.1
-    created: "2026-12-07T14:20:39.080920264Z"
+    created: "2026-12-22T10:38:48.909083004Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -666,7 +696,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.20.0
-    created: "2026-12-07T14:20:39.074950863Z"
+    created: "2026-12-22T10:38:48.901334001Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -696,7 +726,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.19.3
-    created: "2026-12-07T14:20:39.069227554Z"
+    created: "2026-12-22T10:38:48.894108155Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -726,7 +756,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.19.2
-    created: "2026-12-07T14:20:39.063449006Z"
+    created: "2026-12-22T10:38:48.887912834Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -756,7 +786,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.19.1
-    created: "2026-12-07T14:20:39.057686697Z"
+    created: "2026-12-22T10:38:48.880359613Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -786,7 +816,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.19.0
-    created: "2026-12-07T14:20:39.051993256Z"
+    created: "2026-12-22T10:38:48.872893742Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -816,7 +846,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.18.3
-    created: "2026-12-07T14:20:39.046211119Z"
+    created: "2026-12-22T10:38:48.865221593Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -846,7 +876,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.18.2
-    created: "2026-12-07T14:20:39.040357063Z"
+    created: "2026-12-22T10:38:48.857925837Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -876,7 +906,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.18.1
-    created: "2026-12-07T14:20:39.034437244Z"
+    created: "2026-12-22T10:38:48.850921555Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -906,7 +936,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.18.0
-    created: "2026-12-07T14:20:39.027920226Z"
+    created: "2026-12-22T10:38:48.843665058Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -936,7 +966,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.17.5
-    created: "2026-12-07T14:20:39.020828446Z"
+    created: "2026-12-22T10:38:48.836550861Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -966,7 +996,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.17.4
-    created: "2026-12-07T14:20:39.015390195Z"
+    created: "2026-12-22T10:38:48.829227947Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -996,7 +1026,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.17.3
-    created: "2026-12-07T14:20:39.009829823Z"
+    created: "2026-12-22T10:38:48.822930826Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -1026,7 +1056,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.17.2
-    created: "2026-12-07T14:20:39.004118195Z"
+    created: "2026-12-22T10:38:48.815403116Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -1056,7 +1086,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: 2.17.2
-    created: "2026-12-07T14:20:38.998568125Z"
+    created: "2026-12-22T10:38:48.80793663Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -1086,7 +1116,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.17.1
-    created: "2026-12-07T14:20:38.992821062Z"
+    created: "2026-12-22T10:38:48.80056857Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -1116,7 +1146,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.17.0
-    created: "2026-12-07T14:20:38.987452763Z"
+    created: "2026-12-22T10:38:48.793228149Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -1146,7 +1176,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.16.4
-    created: "2026-12-07T14:20:38.982348079Z"
+    created: "2026-12-22T10:38:48.785982717Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -1176,7 +1206,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.16.3
-    created: "2026-12-07T14:20:38.976567291Z"
+    created: "2026-12-22T10:38:48.778765087Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -1206,7 +1236,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.16.2
-    created: "2026-12-07T14:20:38.970895653Z"
+    created: "2026-12-22T10:38:48.771534633Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -1236,7 +1266,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.16.1
-    created: "2026-12-07T14:20:38.964924825Z"
+    created: "2026-12-22T10:38:48.763912115Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -1266,7 +1296,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.16.0
-    created: "2026-12-07T14:20:38.958936014Z"
+    created: "2026-12-22T10:38:48.756468342Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -1296,7 +1326,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.15.2
-    created: "2026-12-07T14:20:39.405861576Z"
+    created: "2026-12-22T10:38:49.34113921Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -1326,7 +1356,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.15.1
-    created: "2026-12-07T14:20:39.400777376Z"
+    created: "2026-12-22T10:38:49.333425664Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -1356,7 +1386,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.15.0
-    created: "2026-12-07T14:20:39.394885716Z"
+    created: "2026-12-22T10:38:49.32620296Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -1386,7 +1416,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.14.3
-    created: "2026-12-07T14:20:39.388953435Z"
+    created: "2026-12-22T10:38:49.318814614Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -1416,7 +1446,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.14.2
-    created: "2026-12-07T14:20:39.383073692Z"
+    created: "2026-12-22T10:38:49.31179817Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -1446,7 +1476,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.14.1
-    created: "2026-12-07T14:20:39.377664921Z"
+    created: "2026-12-22T10:38:49.304749936Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -1476,7 +1506,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.14.0
-    created: "2026-12-07T14:20:39.371311994Z"
+    created: "2026-12-22T10:38:49.298029435Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -1506,7 +1536,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.13.4
-    created: "2026-12-07T14:20:39.364742995Z"
+    created: "2026-12-22T10:38:49.291026536Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -1536,7 +1566,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.13.3
-    created: "2026-12-07T14:20:39.359525027Z"
+    created: "2026-12-22T10:38:49.283199197Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -1566,7 +1596,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.13.2
-    created: "2026-12-07T14:20:39.354226801Z"
+    created: "2026-12-22T10:38:49.275639776Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -1596,7 +1626,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.13.1
-    created: "2026-12-07T14:20:39.34834032Z"
+    created: "2026-12-22T10:38:49.267999737Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -1626,7 +1656,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.13.0
-    created: "2026-12-07T14:20:39.342159619Z"
+    created: "2026-12-22T10:38:49.260156398Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -1656,7 +1686,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.12.7
-    created: "2026-12-07T14:20:39.336195317Z"
+    created: "2026-12-22T10:38:49.248974212Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -1686,7 +1716,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.12.6
-    created: "2026-12-07T14:20:39.330441198Z"
+    created: "2026-12-22T10:38:49.237540808Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -1716,7 +1746,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.12.5
-    created: "2026-12-07T14:20:39.324684438Z"
+    created: "2026-12-22T10:38:49.230159622Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -1746,7 +1776,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.12.4
-    created: "2026-12-07T14:20:39.319155016Z"
+    created: "2026-12-22T10:38:49.222071385Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -1776,7 +1806,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.12.3
-    created: "2026-12-07T14:20:39.313712309Z"
+    created: "2026-12-22T10:38:49.215920206Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -1806,7 +1836,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.12.2
-    created: "2026-12-07T14:20:39.308278466Z"
+    created: "2026-12-22T10:38:49.208416532Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -1836,7 +1866,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.12.1
-    created: "2026-12-07T14:20:39.302644809Z"
+    created: "2026-12-22T10:38:49.201124134Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -1866,7 +1896,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.12.0
-    created: "2026-12-07T14:20:39.297269016Z"
+    created: "2026-12-22T10:38:49.193639644Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -1896,7 +1926,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: 2.12.0
-    created: "2026-12-07T14:20:39.2918534Z"
+    created: "2026-12-22T10:38:49.186341339Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -1926,7 +1956,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.11.0
-    created: "2026-12-07T14:20:39.286530999Z"
+    created: "2026-12-22T10:38:49.179293618Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -1956,7 +1986,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.10.7
-    created: "2026-12-07T14:20:39.281230821Z"
+    created: "2026-12-22T10:38:49.172214076Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -1986,7 +2016,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.10.7
-    created: "2026-12-07T14:20:39.274487527Z"
+    created: "2026-12-22T10:38:49.165812903Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -2016,7 +2046,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.10.6
-    created: "2026-12-07T14:20:39.269572143Z"
+    created: "2026-12-22T10:38:49.158602073Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -2046,7 +2076,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.10.6
-    created: "2026-12-07T14:20:39.262760038Z"
+    created: "2026-12-22T10:38:49.151408507Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -2076,7 +2106,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.10.5
-    created: "2026-12-07T14:20:39.257015295Z"
+    created: "2026-12-22T10:38:49.144012123Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -2106,7 +2136,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.9.8
-    created: "2026-12-07T14:20:39.251261706Z"
+    created: "2026-12-22T10:38:49.136975588Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -2136,7 +2166,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.9.8
-    created: "2026-12-07T14:20:39.245636467Z"
+    created: "2026-12-22T10:38:49.129669234Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -2166,7 +2196,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.9.8
-    created: "2026-12-07T14:20:39.239977894Z"
+    created: "2026-12-22T10:38:49.122673188Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -2196,7 +2226,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.9.7
-    created: "2026-12-07T14:20:39.234140848Z"
+    created: "2026-12-22T10:38:49.114715525Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -2226,7 +2256,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.9.7
-    created: "2026-12-07T14:20:39.228315663Z"
+    created: "2026-12-22T10:38:49.107494989Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -2256,7 +2286,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.9.7
-    created: "2026-12-07T14:20:39.222906422Z"
+    created: "2026-12-22T10:38:49.100082906Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -2286,7 +2316,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: v2.9.7
-    created: "2026-12-07T14:20:39.217246333Z"
+    created: "2026-12-22T10:38:49.09273375Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -2316,7 +2346,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: 2.9.7
-    created: "2026-12-07T14:20:39.211649551Z"
+    created: "2026-12-22T10:38:49.084718049Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -2346,7 +2376,7 @@ entries:
       licenses: MIT
     apiVersion: v2
     appVersion: 2.9.7
-    created: "2026-12-07T14:20:39.206149222Z"
+    created: "2026-12-22T10:38:49.07736206Z"
     dependencies:
     - condition: redis.enabled
       name: redis
@@ -2371,4 +2401,4 @@ entries:
     urls:
     - https://czerwonk.github.io/hakanai/hakanai-0.2.1.tgz
     version: 0.2.1
-generated: "2026-12-07T14:20:38.952463668Z"
+generated: "2026-12-22T10:38:48.748663075Z"
